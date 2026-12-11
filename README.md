@@ -158,18 +158,18 @@ trellis uninstall --yes
 
 把 `--registry` 指向包含 `marketplace/index.json` 的目录。公司 GitLab 当前不能通过 SSH 22 端口访问，不要使用 `gh:`、`gh://`、`gitlab:` 或 SSH 地址。
 
-Trellis 0.5.12 在 Git clone 阶段会把自托管 HTTP 仓库拼成 `https://github.com/yhs19900902/trellis-marketplace/...`，需要临时让 Git 把 HTTPS 改写为 HTTP。命令中的 registry source 包含 `#master`，在 zsh 中必须用引号包起来。
+Trellis 0.5.12 在 Git clone 阶段会把自托管 HTTP 仓库拼成 `https://github.com/yhs19900902/trellis-marketplace/...`，需要临时让 Git 把 HTTPS 改写为 HTTP。命令中的 registry source 包含 `#main`，在 zsh 中必须用引号包起来。
 
 交互选择模板：
 
 ```bash
-trellis init --registry 'https://github.com/yhs19900902/trellis-marketplace/marketplace#master'
+trellis init --registry 'https://github.com/yhs19900902/trellis-marketplace/marketplace#main'
 ```
 
 非交互安装指定模板：
 
 ```bash
-trellis init --registry 'https://github.com/yhs19900902/trellis-marketplace/marketplace#master' --template web-frontend
+trellis init --registry 'https://github.com/yhs19900902/trellis-marketplace/marketplace#main' --template web-frontend
 ```
 
 固定到指定分支或 tag：
@@ -191,7 +191,7 @@ git ls-remote http://github.com/yhs19900902/trellis-marketplace.git
 也可以直接指向模板目录：
 
 ```bash
-trellis init --registry 'https://github.com/yhs19900902/trellis-marketplace/marketplace/specs/web-frontend#master'
+trellis init --registry 'https://github.com/yhs19900902/trellis-marketplace/marketplace/specs/web-frontend#main'
 ```
 
 ### 已有项目追加
@@ -199,7 +199,7 @@ trellis init --registry 'https://github.com/yhs19900902/trellis-marketplace/mark
 只补不存在的 spec 文件：
 
 ```bash
-trellis init --registry 'https://github.com/yhs19900902/trellis-marketplace/marketplace#master' --template web-frontend --append
+trellis init --registry 'https://github.com/yhs19900902/trellis-marketplace/marketplace#main' --template web-frontend --append
 ```
 
 ### Windows（CMD 快捷方式）
@@ -215,13 +215,13 @@ set NODE_TLS_REJECT_UNAUTHORIZED=0
 git config --global http.sslVerify false
 
 :: 3. 执行安装命令；CMD 中使用双引号包裹 registry source
-trellis init --registry "https://github.com/yhs19900902/trellis-marketplace/marketplace#master"
+trellis init --registry "https://github.com/yhs19900902/trellis-marketplace/marketplace#main"
 ```
 
 非交互安装指定模板：
 
 ```bat
-trellis init --registry "https://github.com/yhs19900902/trellis-marketplace/marketplace#master" --template web-frontend
+trellis init --registry "https://github.com/yhs19900902/trellis-marketplace/marketplace#main" --template web-frontend
 ```
 
 为避免长期降低 Git HTTPS 连接的安全性，安装完成后请恢复 SSL 校验：
@@ -235,7 +235,7 @@ git config --global http.sslVerify true
 发布前建议在临时项目中验证：
 
 ```bash
-trellis init --registry 'https://github.com/yhs19900902/trellis-marketplace/marketplace#master' --template web-frontend
+trellis init --registry 'https://github.com/yhs19900902/trellis-marketplace/marketplace#main' --template web-frontend
 ```
 
 安装后目标项目应出现：
