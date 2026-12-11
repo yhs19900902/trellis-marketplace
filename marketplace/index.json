@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "templates": [
+    {
+      "id": "web-frontend",
+      "type": "spec",
+      "name": "Vue3 Frontend Guide",
+      "description": "基于前端Vue3工程的怡合达 Vue3 前端工程规范、项目内置能力、Jest 测试与 Trellis 通用思考指南。",
+      "path": "marketplace/specs/web-frontend",
+      "tags": [
+        "vue3",
+        "vite",
+        "typescript",
+        "pinia",
+        "portal-cms-vue",
+        "ant-design-vue",
+        "yui",
+        "jest",
+        "frontend"
+      ]
+    },
+    {
+      "id": "java-backend",
+      "type": "spec",
+      "name": "backend developed using the java",
+      "description": "后端开发，基于java jdk21+spring cloud alibaba体系+MyBatis-Plus-Join Rest API的开发规范",
+      "path": "marketplace/specs/java-backend",
+      "tags": [
+        "java",
+        "jdk",
+        "spring boot",
+        "spring cloud",
+        "spring cloud alibaba",
+        "MyBatis",
+        "rocketMq",
+        "rest api",
+        "nacos",
+        "seata",
+        "xxl-job",
+        "redis",
+        "backend"
+      ]
+    },
+    {
+      "id": "trellis-spec-bootstarp",
+      "type": "skill",
+      "name": "Trellis Spec Bootstarp",
+      "description": "用于引导生成项目专属 Trellis 编码规范的平台无关工作流",
+      "path": "marketplace/skills/trellis-spec-bootstarp",
+      "tags": ["trellis", "spec", "bootstrap", "codebase-analysis"]
+    },
+    {
+      "id": "frontend-fullchain-optimization",
+      "type": "skill",
+      "name": "Frontend Full-Chain Optimization",
+      "description": "基于 Web Vitals 的前端性能诊断与优化工作流",
+      "path": "marketplace/skills/frontend-fullchain-optimization",
+      "tags": ["frontend", "performance", "web-vitals", "lighthouse", "optimization"]
+    }
+  ]
+}
